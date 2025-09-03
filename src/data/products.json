@@ -1,0 +1,291 @@
+[
+  {
+    "id": 1,
+    "name": "Hedamo Organic Honey",
+    "image": "/images/honey.jpg",
+    "category": "Food",
+    "description": "Pure, golden wild honey harvested sustainably from the pristine Himalayan foothills. Unprocessed and packed with natural enzymes, this honey is perfect for sweetening beverages, drizzling over breakfast bowls, or boosting immunity.",
+    "features": [
+      "100% Raw & Unprocessed",
+      "Rich in antioxidants and natural enzymes",
+      "Eco-friendly, sustainably sourced",
+      "Glass jar packaging to preserve freshness",
+      "Certified organic"
+    ],
+    "nutrition": {
+      "calories": 70,
+      "sugar": "15g",
+      "carbs": "17g",
+      "protein": "0g",
+      "fat": "0g",
+      "fiber": "0g",
+      "vitaminC": "2mg",
+      "iron": "0.3mg"
+    },
+    "traceability": {
+      "origin": "Himalayan Foothills, India",
+      "harvestDate": "2025-02-01",
+      "batch": "HMF-2025-02"
+    },
+    "reviews": [
+      { "user": "Ananya", "rating": 5, "comment": "Best honey I've ever tasted! Thick, aromatic, and not overly sweet." },
+      { "user": "Raj", "rating": 4, "comment": "Good quality but a little pricey compared to local brands." },
+      { "user": "Sneha", "rating": 5, "comment": "My kids love this with warm milk. Will order again." }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Hedamo Herbal Tea",
+    "image": "/images/tea.jpg",
+    "category": "Beverage",
+    "description": "A calming infusion of lemongrass, chamomile, tulsi, and peppermint. Crafted to help you unwind after a long day, this caffeine-free herbal blend has a naturally soothing aroma.",
+    "features": [
+      "Caffeine-free and non-addictive",
+      "Blend of organic herbs",
+      "Promotes relaxation and stress relief",
+      "Packed in eco-friendly sachets",
+      "Rich aroma with a smooth finish"
+    ],
+    "nutrition": {
+      "calories": 0,
+      "caffeine": "0mg",
+      "carbs": "0g",
+      "protein": "0g",
+      "sodium": "0mg"
+    },
+    "traceability": {
+      "origin": "Kerala, India",
+      "harvestDate": "2025-01-20",
+      "batch": "TEA-2025-01"
+    },
+    "reviews": [
+      { "user": "Priya", "rating": 5, "comment": "Perfect for evening relaxation." },
+      { "user": "Mohan", "rating": 4, "comment": "Smooth and refreshing. Slightly light flavor but enjoyable." },
+      { "user": "Leela", "rating": 5, "comment": "Smells heavenly and helps me sleep better." }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Hedamo Almond Butter",
+    "image": "/images/butter.jpg",
+    "category": "Food",
+    "description": "Creamy almond butter made from slow-roasted Californian almonds. A rich, nutty spread high in protein and healthy fats, perfect for toast, smoothies, or baking.",
+    "features": [
+      "High protein and fiber content",
+      "No added sugar or palm oil",
+      "Gluten-free and vegan",
+      "Rich roasted flavor",
+      "Packed with Vitamin E"
+    ],
+    "nutrition": {
+      "calories": 190,
+      "fat": "16g",
+      "saturatedFat": "1.5g",
+      "protein": "6g",
+      "carbs": "7g",
+      "fiber": "3g",
+      "vitaminE": "7mg",
+      "calcium": "60mg"
+    },
+    "traceability": {
+      "origin": "California, USA",
+      "harvestDate": "2025-01-10",
+      "batch": "ALM-2025-01"
+    },
+    "reviews": [
+      { "user": "Rahul", "rating": 5, "comment": "Delicious and healthy spread. Tastes fresh and pure." },
+      { "user": "Neha", "rating": 4, "comment": "Texture is a bit thick but flavor is spot on." },
+      { "user": "Sunil", "rating": 5, "comment": "Great pre-workout snack. Love it with bananas!" }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Hedamo Organic Turmeric Powder",
+    "image": "/images/turmeric.jpg",
+    "category": "Spices",
+    "description": "Golden turmeric powder sourced from organic farms in Tamil Nadu. Known for its high curcumin content, this spice enhances flavor while supporting immunity and joint health.",
+    "features": [
+      "High curcumin content",
+      "Anti-inflammatory properties",
+      "100% pure and chemical-free",
+      "Enhances flavor and color in food",
+      "Packed in resealable pouch for freshness"
+    ],
+    "nutrition": {
+      "calories": 20,
+      "carbs": "4g",
+      "protein": "1g",
+      "fat": "0.3g",
+      "fiber": "2g",
+      "curcumin": "6%"
+    },
+    "traceability": {
+      "origin": "Tamil Nadu, India",
+      "harvestDate": "2025-02-15",
+      "batch": "TRM-2025-02"
+    },
+    "reviews": [
+      { "user": "Meena", "rating": 5, "comment": "Adds amazing flavor and color to dishes." },
+      { "user": "Harish", "rating": 5, "comment": "Strong aroma, much better than store brands." }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Hedamo Coconut Oil",
+    "image": "/images/coconut.jpg",
+    "category": "Wellness",
+    "description": "Cold-pressed virgin coconut oil extracted from fresh Kerala coconuts. Suitable for cooking, hair care, and skin hydration.",
+    "features": [
+      "Cold-pressed to retain nutrients",
+      "Multi-purpose: cooking, skincare, haircare",
+      "Rich tropical aroma",
+      "No preservatives or chemicals",
+      "Glass bottle packaging"
+    ],
+    "nutrition": {
+      "calories": 120,
+      "fat": "14g",
+      "saturatedFat": "13g",
+      "protein": "0g",
+      "carbs": "0g"
+    },
+    "traceability": {
+      "origin": "Kerala, India",
+      "harvestDate": "2025-01-28",
+      "batch": "COC-2025-01"
+    },
+    "reviews": [
+      { "user": "Kiran", "rating": 4, "comment": "Great for cooking and skin hydration." },
+      { "user": "Deepa", "rating": 5, "comment": "Helped my hair grow stronger and shinier!" }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Hedamo Organic Green Tea",
+    "image": "/images/green-tea.jpg",
+    "category": "Beverage",
+    "description": "Freshly picked green tea leaves minimally processed to retain antioxidants. A light, refreshing brew that promotes metabolism and energy.",
+    "features": [
+      "Rich in antioxidants",
+      "Boosts metabolism",
+      "Fresh and light taste",
+      "Sourced from Darjeeling estates"
+    ],
+    "nutrition": {
+      "calories": 2,
+      "caffeine": "30mg",
+      "antioxidants": "High"
+    },
+    "traceability": {
+      "origin": "Darjeeling, India",
+      "harvestDate": "2025-02-05"
+    },
+    "reviews": [
+      { "user": "Ravi", "rating": 5, "comment": "Clean taste and gives me energy without jitters." }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Hedamo Chia Seeds",
+    "image": "/images/chia.jpg",
+    "category": "Superfood",
+    "description": "Nutrient-dense chia seeds rich in omega-3, fiber, and plant protein. Perfect for smoothies, puddings, and baking.",
+    "features": [
+      "High in Omega-3",
+      "Good source of fiber and protein",
+      "Gluten-free and vegan",
+      "Versatile ingredient"
+    ],
+    "nutrition": {
+      "calories": 138,
+      "fat": "9g",
+      "protein": "5g",
+      "carbs": "12g",
+      "fiber": "10g",
+      "omega3": "4.9g"
+    },
+    "traceability": {
+      "origin": "Madhya Pradesh, India",
+      "harvestDate": "2025-01-18"
+    },
+    "reviews": [
+      { "user": "Vikram", "rating": 5, "comment": "Great quality, swells up well in water." }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Hedamo Organic Amla Juice",
+    "image": "/images/amla.jpg",
+    "category": "Wellness",
+    "description": "Cold-pressed Amla (Indian Gooseberry) juice rich in Vitamin C. Supports immunity and digestive health.",
+    "features": [
+      "Boosts immunity",
+      "High Vitamin C content",
+      "No added sugar",
+      "Cold-pressed technology"
+    ],
+    "nutrition": {
+      "calories": 20,
+      "vitaminC": "700mg",
+      "sugar": "0g"
+    },
+    "traceability": {
+      "origin": "Uttarakhand, India",
+      "harvestDate": "2025-02-12"
+    },
+    "reviews": [
+      { "user": "Arjun", "rating": 5, "comment": "Strong taste but feels very healthy." }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Hedamo Organic Quinoa",
+    "image": "/images/quinoa.jpg",
+    "category": "Grains",
+    "description": "Premium white quinoa packed with plant protein and fiber. Great substitute for rice or pasta in healthy meals.",
+    "features": [
+      "High in protein and fiber",
+      "Gluten-free",
+      "Quick-cooking and versatile"
+    ],
+    "nutrition": {
+      "calories": 222,
+      "protein": "8g",
+      "carbs": "39g",
+      "fiber": "5g",
+      "iron": "2.8mg"
+    },
+    "traceability": {
+      "origin": "Andes Region, Peru",
+      "harvestDate": "2025-01-30"
+    },
+    "reviews": [
+      { "user": "Maya", "rating": 5, "comment": "Fluffy and tasty. Perfect for salads." }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Hedamo Organic Jaggery Powder",
+    "image": "/images/jaggery.jpg",
+    "category": "Sweetener",
+    "description": "Unrefined jaggery powder made from sugarcane juice. A natural sweetener packed with minerals.",
+    "features": [
+      "Unrefined natural sweetener",
+      "Rich in iron and magnesium",
+      "Perfect for desserts and beverages"
+    ],
+    "nutrition": {
+      "calories": 60,
+      "carbs": "15g",
+      "sugar": "13g",
+      "iron": "2mg"
+    },
+    "traceability": {
+      "origin": "Maharashtra, India",
+      "harvestDate": "2025-02-10"
+    },
+    "reviews": [
+      { "user": "Sonia", "rating": 5, "comment": "Better alternative to refined sugar." }
+    ]
+  }
+]
